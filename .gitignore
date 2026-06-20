@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+checkpoints.db
+graphify-out/
+chroma_db/
+*.db
+*.sqlite3
+data/chroma/
+.idea/
